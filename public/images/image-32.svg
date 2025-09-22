@@ -1,0 +1,8 @@
+<!-- public/images/team-member-1.svg -->
+<svg width="150" height="150" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="150" height="150" fill="transparent"/>
+<circle cx="75" cy="75" r="70" fill="#FCD34D"/>
+<circle cx="75" cy="60" r="25" fill="#FFFFFF"/>
+<path d="M75 95C55.6701 95 40 110.67 40 130H110C110 110.67 94.3299 95 75 95Z" fill="#FFFFFF"/>
+<circle cx="75" cy="75" r="70" stroke="#D97706" stroke-width="4"/>
+</svg>
